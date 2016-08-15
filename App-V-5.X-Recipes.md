@@ -1,7 +1,7 @@
 ## App-V 5.x Recipes
 
 | Application Name  | App-V Recipe |
-|---|---|
+|-------------------|------------------------------------------------------------------------------------------------------|
 | 7-Zip 9.20  | http://rorymon.com/blog/?page_id=1953  |
 | Adobe Acrobat XI  | http://www.applepie.se/acrobat-xi-and-app-v-5  |
 | Adobe PhotoShop CS5  | https://ittechlog.wordpress.com/2013/10/11/virtualize-adobe-photoshop-cs5-using-microsoft-app-v-5-0/  |
